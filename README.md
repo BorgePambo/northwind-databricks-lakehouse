@@ -1,7 +1,5 @@
 # northwind-databricks-lakehouse
 
-# Northwind Databricks Lakehouse
-
 ## 📌 Visão Geral
 
 Este projeto implementa um **Lakehouse completo no Databricks** utilizando o dataset clássico **Northwind**, seguindo a **arquitetura Medallion (Bronze / Silver / Gold)** e **Lakeflow (Delta Live Tables)** para ingestão, qualidade de dados e governança.
